@@ -1,21 +1,21 @@
 {
     "3231.TW": {
-        "price": 164.5,
-        "change_52w": "14.89%",
+        "price": 167.0,
+        "change_52w": "18.44%",
         "beta": 0.74,
-        "trailing_pe": 11.27,
-        "peg": 0.25,
-        "dividend_yield": "3.40%",
+        "trailing_pe": 11.44,
+        "peg": 0.27,
+        "dividend_yield": "3.29%",
         "revenue_growth": "102.40%",
         "roe": "29.69%",
         "debt_to_equity": 135.94,
-        "ma5": 161.7,
-        "ma20": 163.7,
-        "ma60": 179.07,
-        "rsi": 46.49,
-        "k": 68.61,
-        "d": 51.42,
-        "dif": -5.41,
-        "macd_hist": 0.94
+        "ma5": 163.0,
+        "ma20": 163.35,
+        "ma60": 178.8,
+        "rsi": 45.9,
+        "k": 77.1,
+        "d": 60.73,
+        "dif": -4.44,
+        "macd_hist": 1.5
     }
 }
