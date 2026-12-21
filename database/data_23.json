@@ -1,23 +1,4 @@
 {
-    "2330.TW": {
-        "price": 2125.0,
-        "change_52w": "45.05%",
-        "beta": 1.24,
-        "trailing_pe": 21.8,
-        "peg": 0.62,
-        "dividend_yield": "1.22%",
-        "revenue_growth": "50.90%",
-        "roe": "41.86%",
-        "debt_to_equity": 15.19,
-        "ma5": 2057.0,
-        "ma20": 2144.03,
-        "ma60": 2296.52,
-        "rsi": 36.53,
-        "k": 43.46,
-        "d": 28.78,
-        "dif": -52.72,
-        "macd_hist": -1.46
-    },
     "2382.TW": {
         "price": 281.0,
         "change_52w": "5.24%",
@@ -41,7 +22,7 @@
         "price": 222.5,
         "change_52w": "-0.67%",
         "beta": 0.85,
-        "trailing_pe": 13.3,
+        "trailing_pe": 13.55,
         "peg": 1.32,
         "dividend_yield": "3.22%",
         "revenue_growth": "46.50%",
